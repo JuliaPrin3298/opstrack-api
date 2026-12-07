@@ -14,6 +14,7 @@ def status():
         "status": "active"
     }
 
+
 @app.route("/tickets")
 def tickets():
     """Retorna a lista de tickets."""
