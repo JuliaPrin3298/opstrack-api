@@ -9,13 +9,15 @@ app = Flask(__name__)
 # ajuste na api
 @app.route("/status")
 def status():
+    """Retorna o status do serviço."""
     return {
         "status": "active"
     }
 
-
 @app.route("/tickets")
 def tickets():
+    """Retorna a lista de tickets."""
+
     return [
         {
             "id": 1,
@@ -37,6 +39,8 @@ def tickets():
 
 @app.route("/sobre")
 def sobre():
+    """Retorna informações gerais da API."""
+
     return {
         "nome": "Minha API",
         "versao": "1.0.0"
